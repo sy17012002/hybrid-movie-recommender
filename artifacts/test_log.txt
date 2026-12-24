@@ -1,0 +1,16 @@
+test_benchmark (test_recommender.Tests.test_benchmark) ... ok
+test_cold_start (test_recommender.Tests.test_cold_start) ... ok
+test_deterministic_recommendations (test_recommender.Tests.test_deterministic_recommendations) ... ok
+test_duplicate_validation (test_recommender.Tests.test_duplicate_validation) ... ok
+test_invalid_weights (test_recommender.Tests.test_invalid_weights) ... ok
+test_metric_known_result (test_recommender.Tests.test_metric_known_result) ... ok
+test_models_exclude_seen (test_recommender.Tests.test_models_exclude_seen) ... ok
+test_optional_neural (test_recommender.Tests.test_optional_neural) ... skipped 'PyTorch not installed'
+test_rating_validation (test_recommender.Tests.test_rating_validation) ... ok
+test_split_no_leakage (test_recommender.Tests.test_split_no_leakage) ... ok
+test_zero_hit (test_recommender.Tests.test_zero_hit) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.072s
+
+OK (skipped=1)
